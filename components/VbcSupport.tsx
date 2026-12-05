@@ -189,34 +189,12 @@ export function VbcSupport() {
           </p>
 
           <h3 className="font-serif text-xl mb-3">How to give</h3>
-          <p className="text-glasslight/80 leading-[1.8] mb-4">
-            Until VBC has an online giving portal, please give by bank transfer:
-          </p>
-          <dl className="grid grid-cols-[auto_1fr] gap-x-6 gap-y-1.5 text-sm mb-6 max-w-md">
-            <dt className="text-glasslight/60">Account name</dt>
-            <dd>Vocational Bible College Ltd</dd>
-            <dt className="text-glasslight/60">BSB</dt>
-            <dd>032-278</dd>
-            <dt className="text-glasslight/60">Account number</dt>
-            <dd>694170</dd>
-            <dt className="text-glasslight/60">Reference</dt>
-            <dd>NL + your name</dd>
-          </dl>
-          <p className="text-glasslight/80 leading-[1.8] text-sm max-w-2xl">
-            Then email{' '}
-            <a
-              href="mailto:finances@vbc.edu.au"
-              className="text-[#A6E3CC] underline underline-offset-2"
-            >
-              finances@vbc.edu.au
-            </a>{' '}
-            with your name and address so VBC can send your tax receipt. If you&rsquo;re pledging a
-            regular amount, let them know that too. Vocational Bible College Ltd is a Deductible
-            Gift Recipient.
+          <p className="text-glasslight/80 leading-[1.8] mb-5 max-w-2xl">
+            It takes two minutes: a bank transfer, then a quick email to VBC for your tax receipt.
           </p>
           <Link
             href="/give"
-            className="inline-block mt-6 bg-[#A6E3CC] text-nave text-sm font-medium px-6 py-3 rounded hover:opacity-90 transition-opacity"
+            className="inline-block bg-[#A6E3CC] text-nave text-sm font-medium px-6 py-3 rounded hover:opacity-90 transition-opacity"
           >
             Set up my gift &rarr;
           </Link>
