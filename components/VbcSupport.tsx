@@ -81,9 +81,10 @@ export function VbcSupport() {
             Are we asking each other to do things few of us have ever been taught how to do?
           </h2>
           <p className="text-glasslight/80 leading-[1.8] mb-4">
-            We want to share our faith, but who&rsquo;s helped us start that conversation? We want
-            to care for one another, but who&rsquo;s sat beside us as we learned to sit with a
-            grieving friend? We want to read the Bible well, but who&rsquo;s shown us how the whole
+            We want people to share their faith, but who&rsquo;s helped them start that
+            conversation? We encourage people to care for one another, but who&rsquo;s sat beside
+            them as they learned to sit with a grieving friend? We know reading the Bible is
+            God&rsquo;s way for us to know him, but who&rsquo;s shown people how the whole of his
             story fits together?
           </p>
           <p className="text-glasslight/80 leading-[1.8] mb-4">
