@@ -5,9 +5,11 @@ import PostCard from '@/components/PostCard'
 import PrayerSignup from '@/components/PrayerSignup'
 import TestimonialCarousel from '@/components/TestimonialCarousel'
 import { getAllPosts } from '@/lib/posts'
+import { VbcHero, VbcSupport } from '@/components/VbcSupport'
+import GiveBanner from '@/components/GiveBanner'
 
 export const metadata: Metadata = {
-  title: { absolute: 'The Ordinary Pastor — Nick Lockwood' },
+  title: { absolute: 'Everyone can. — Nicholas Lockwood, Vocational Bible College WA' },
   description:
     'Nick Lockwood — Baptist pastor, preacher, and writer based in Perth, WA. Writing on ministry, ordinary faithfulness, and what it means to follow Jesus in the small things.',
   openGraph: {
@@ -22,6 +24,11 @@ export default function HomePage() {
 
   return (
     <>
+      {/* Vocational Bible College — front and centre */}
+      <GiveBanner />
+      <VbcHero />
+      <VbcSupport />
+
       {/* Hero — full-bleed background image */}
       <section className="relative border-b border-stone-border overflow-hidden">
         <Image
@@ -37,9 +44,9 @@ export default function HomePage() {
           <p className="text-white/60 text-xs uppercase tracking-widest mb-6 font-sans">
             Nick Lockwood &middot; Perth, WA
           </p>
-          <h1 className="font-serif text-white text-4xl md:text-5xl font-medium leading-tight mb-5 max-w-xl">
+          <h2 className="font-serif text-white text-4xl md:text-5xl font-medium leading-tight mb-5 max-w-xl">
             Ordinary people. Extraordinary God.
-          </h1>
+          </h2>
           <p className="text-white/75 text-base md:text-lg leading-relaxed mb-8 max-w-lg">
             Pastor, preacher, mentor and ordinary follower of Jesus.
           </p>
