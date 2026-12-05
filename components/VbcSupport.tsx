@@ -78,13 +78,13 @@ export function VbcSupport() {
         {/* The problem */}
         <div className="mb-14 max-w-2xl">
           <h2 className="font-serif text-2xl md:text-3xl font-medium mb-5">
-            We ask Christians to do things we&rsquo;ve rarely taught them how to do.
+            Most of us want to do more with our faith than we feel ready for.
           </h2>
           <p className="text-glasslight/80 leading-[1.8] mb-4">
-            We encourage people to share their faith, but who&rsquo;s helped them start that
-            conversation? We encourage them to care for one another, but who&rsquo;s sat beside them
-            as they learned to sit with a grieving friend? We encourage them to read the Bible, but
-            who&rsquo;s shown them how the whole story fits together?
+            We want to share our faith, but who&rsquo;s helped us start that conversation? We want
+            to care for one another, but who&rsquo;s sat beside us as we learned to sit with a
+            grieving friend? We want to read the Bible well, but who&rsquo;s shown us how the whole
+            story fits together?
           </p>
           <p className="text-glasslight/80 leading-[1.8] mb-4">
             Vocational Bible College is here to help local churches across Perth and regional WA
