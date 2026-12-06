@@ -78,7 +78,7 @@ export function VbcSupport() {
         {/* The problem */}
         <div className="mb-14 max-w-2xl">
           <h2 className="font-serif text-2xl md:text-3xl font-medium mb-5">
-            Are we asking each other to do things few of us have ever been taught how to do?
+            How do we help each other do what we long to do, but don&rsquo;t feel ready for?
           </h2>
           <p className="text-glasslight/80 leading-[1.8] mb-4">
             We want people to share their faith, but who&rsquo;s helped them start that
