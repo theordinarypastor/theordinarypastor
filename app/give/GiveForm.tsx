@@ -30,6 +30,7 @@ function CopyRow({ label, value }: { label: string; value: string }) {
 
 export default function GiveForm() {
   const [name, setName] = useState('')
+  const [email, setEmail] = useState('')
   const [address, setAddress] = useState('')
   const [amount, setAmount] = useState('')
   const [frequency, setFrequency] = useState<(typeof FREQUENCIES)[number]>('each month')
@@ -47,16 +48,18 @@ export default function GiveForm() {
         `I'd like to support Nicholas Lockwood's work as WA Lead for Vocational Bible College.`,
         '',
         `Name: ${name || '[your name]'}`,
-        `Postal address (for my tax receipt): ${address || '[your address]'}`,
+        `Email (for my tax receipts): ${email || '[your email]'}`,
+        address.trim() ? `Postal address (for a Christmas card): ${address.trim()}` : null,
         `Amount: $${amount || '[amount]'} ${frequency}`,
         `Bank transfer reference: ${reference}`,
         anonymous ? 'Please keep my gift anonymous to Nicholas.' : '',
         '',
         'Thank you!',
       ]
+        .filter((l): l is string => l !== null)
         .filter((l, i, a) => !(l === '' && a[i - 1] === ''))
         .join('\n'),
-    [name, address, amount, frequency, anonymous, reference],
+    [name, email, address, amount, frequency, anonymous, reference],
   )
 
   const mailto = `mailto:${FINANCE_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
@@ -124,8 +127,19 @@ export default function GiveForm() {
             />
           </label>
           <label className="text-sm text-ink">
-            Postal address (for your tax receipt)
+            Email (for your tax receipts)
             <input
+              type="email"
+              autoComplete="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              className="mt-1 w-full bg-white border border-stone-border rounded px-3 h-11 focus:outline-none focus:border-forest-glass"
+            />
+          </label>
+          <label className="text-sm text-ink">
+            Postal address <span className="text-mortar">(optional, for a Christmas card)</span>
+            <input
+              autoComplete="street-address"
               value={address}
               onChange={(e) => setAddress(e.target.value)}
               className="mt-1 w-full bg-white border border-stone-border rounded px-3 h-11 focus:outline-none focus:border-forest-glass"
