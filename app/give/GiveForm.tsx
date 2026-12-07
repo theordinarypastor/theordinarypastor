@@ -49,7 +49,7 @@ export default function GiveForm() {
         '',
         `Name: ${name || '[your name]'}`,
         `Email (for my tax receipts): ${email || '[your email]'}`,
-        address.trim() ? `Postal address (for a Christmas card): ${address.trim()}` : null,
+        address.trim() ? `Postal address: ${address.trim()}` : null,
         `Amount: $${amount || '[amount]'} ${frequency}`,
         `Bank transfer reference: ${reference}`,
         anonymous ? 'Please keep my gift anonymous to Nicholas.' : '',
@@ -137,7 +137,7 @@ export default function GiveForm() {
             />
           </label>
           <label className="text-sm text-ink">
-            Postal address <span className="text-mortar">(optional, for a Christmas card)</span>
+            Postal address <span className="text-mortar">(optional)</span>
             <input
               autoComplete="street-address"
               value={address}
