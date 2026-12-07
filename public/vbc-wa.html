@@ -33,6 +33,7 @@
 .vbcwa h3{font-size:20px;font-weight:600;letter-spacing:.02em;margin-bottom:6px}
 .vbcwa p{margin:0 0 14px}
 .vbcwa .eyebrow{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+.vbcwa .eyebrow.big{font-size:clamp(18px,2.2vw,24px);letter-spacing:.28em;margin-bottom:18px}
 .vbcwa .lede{font-size:clamp(19px,2vw,22px);color:var(--text);max-width:40em}
 .vbcwa .center{text-align:center;margin-left:auto;margin-right:auto}
 .vbcwa .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
@@ -75,10 +76,6 @@
 .vbcwa .hub .course{margin-top:10px;font-size:14px;font-weight:600;color:var(--navy)}
 .vbcwa .hub.soon{background:#fff;border:2px dashed #cfd8df}
 .vbcwa .hub.soon .where{color:var(--blue)}
-.vbcwa .outcome{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center}
-.vbcwa .outcome div{border-top:1px solid var(--line);padding-top:18px}
-.vbcwa .outcome b{display:block;font-size:40px;font-weight:300;color:var(--red);line-height:1}
-.vbcwa .outcome small{display:block;margin-top:8px;font-size:15px}
 
 /* How */
 .vbcwa .how{background:var(--navy);color:#dfe8ef}
@@ -89,10 +86,13 @@
 .vbcwa .steps p{font-size:16px;margin:0}
 
 /* Stories */
+.vbcwa .stories{padding-top:clamp(16px,3vw,32px)}
 .vbcwa .stories .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
 .vbcwa .story{margin:0;padding:26px;background:var(--soft);display:flex;flex-direction:column}
-.vbcwa .story p{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:19px;line-height:1.5;color:var(--ink);letter-spacing:0;margin-bottom:18px}
+.vbcwa .story .lead{font:600 13px/1.4 proxima-nova,Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.vbcwa .story p{font-size:17px;line-height:1.6;color:var(--text);margin-bottom:18px}
 .vbcwa .story figcaption{margin-top:auto;font-size:14px;line-height:1.4}
+.vbcwa .story figcaption a{color:var(--red)}
 .vbcwa .story figcaption b{display:block;font-weight:600;color:var(--ink)}
 
 /* Contact */
@@ -114,7 +114,6 @@
 @media (max-width:760px){
   .vbcwa{font-size:17px}
   .vbcwa .why .cols,.vbcwa .ways,.vbcwa .steps,.vbcwa .stories .grid,.vbcwa .contact .cols,.vbcwa .row2{grid-template-columns:1fr}
-  .vbcwa .outcome{grid-template-columns:1fr}
 }
 </style>
 
@@ -124,7 +123,7 @@
   <section class="hero">
     <div class="wrap center">
       <img src="https://images.squarespace-cdn.com/content/v1/57ad1412414fb5e8bfce7b43/1472178875019-74L8YF8X9X7WHUM4VIAH/VBC+Logo.jpg?format=500w" alt="Vocational Bible College">
-      <p class="eyebrow">Western Australia</p>
+      <p class="eyebrow big">Western Australia</p>
       <h1>Everyone can.</h1>
       <p class="lede">Practical Bible training for everyday Christians, in their own church, with a mentor alongside. Know Jesus deeply, and help others know him too.</p>
       <div class="btns">
@@ -138,10 +137,9 @@
   <section class="why">
     <div class="wrap cols">
       <div>
-        <p class="eyebrow">Why</p>
-        <h2>Training for the whole church, not just the few</h2>
+        <h2>Training for everyone in the church</h2>
         <p>Imagine a Western Australia where every community, however small or remote, has Christians who can open the Bible with someone, talk honestly about faith, and sit with someone who&rsquo;s suffering. Even where the local church has no pastor.</p>
-        <p>Christians who see how their ordinary lives fit into God&rsquo;s extraordinary purposes, and have the courage, character and skills to live that out.</p>
+        <p>Christians who see how their everyday lives fit into God&rsquo;s everyday purposes, and have the courage, character and skills to live that out.</p>
       </div>
       <blockquote>That&rsquo;s Jesus building his church. VBC is here to help.<span>Vocational Bible College WA</span></blockquote>
     </div>
@@ -151,7 +149,6 @@
   <section>
     <div class="wrap">
       <div class="center" style="max-width:40em">
-        <p class="eyebrow">What</p>
         <h2>Two ways to train in WA</h2>
         <p>Accredited courses from Certificate IV through to Diploma and Advanced Diploma, while you keep living, working and serving where you are.</p>
       </div>
@@ -228,19 +225,37 @@
           <p class="course"><a href="#start-a-hub">Let&rsquo;s talk &rarr;</a></p>
         </div>
       </div>
-      <div class="outcome">
-        <div><b>1</b><small>might go on into ministry</small></div>
-        <div><b>1&ndash;2</b><small>start leading a small group</small></div>
-        <div><b>The rest</b><small>know their place in the church and serve in their own networks</small></div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="stories">
+    <div class="wrap">
+      <div class="center"><p class="eyebrow">Stories</p><h2>Everyday Christians, growing</h2></div>
+      <div class="grid">
+        <figure class="story">
+          <p class="lead">Thomas</p>
+          <p>Thomas never told anyone he felt called to ministry. He just turned up and served faithfully in his local youth group, week after week. When he joined his church&rsquo;s hub, he found gifts he didn&rsquo;t know he had, and people around him who saw them too. He went on to two more years of study and hands-on training through a ministry training strategy, and today he&rsquo;s a youth pastor.</p>
+          <figcaption><b>Youth pastor</b>Trained through a Perth hub</figcaption>
+        </figure>
+        <figure class="story">
+          <p class="lead">Louise</p>
+          <p>Louise left school after Year 10 and spent years in witchcraft before she met Jesus. She came to faith with no idea what the Bible said, and her ministry was making morning tea. In her hub she grew in faith, and in confidence caring for the people on her team. She has since studied at TAFE as an education assistant and now works in schools.</p>
+          <figcaption><b>Education assistant</b>Trained through a Perth hub</figcaption>
+        </figure>
+        <figure class="story">
+          <p class="lead">Leah</p>
+          <p>At 19, Leah is spending a gap year serving in the youth program at Carey Baptist Church, leading worship and caring for a group of teenage girls. She studies the Certificate IV through Carey&rsquo;s RISE hub, alongside her parents. &ldquo;It&rsquo;s a day a week, but you get to learn heaps.&rdquo;</p>
+          <figcaption><b>Student, Certificate IV</b>Carey Baptist Church, Harrisdale &middot; <a href="https://www.vbc.edu.au/stories/leah-philp">Read Leah&rsquo;s story</a></figcaption>
+        </figure>
       </div>
-      <p class="note center" style="margin-top:14px">What we pray for from every group of ten in a hub.</p>
+      <p class="center" style="margin-top:26px"><a class="btn ghost" href="https://www.vbc.edu.au/stories">More stories from VBC</a></p>
     </div>
   </section>
 
   <!-- How -->
   <section class="how">
     <div class="wrap">
-      <p class="eyebrow" style="color:#7fd0f2">How</p>
       <h2>Starting a hub in your church</h2>
       <ol class="steps">
         <li><h3>Talk it through</h3><p>A conversation with Nicholas about your church, your people and the vision for a hub.</p></li>
@@ -250,23 +265,37 @@
     </div>
   </section>
 
-  <!-- Stories -->
-  <section class="stories">
+  <!-- Partner -->
+  <section class="partner">
     <div class="wrap">
-      <div class="center"><p class="eyebrow">Stories</p><h2>What people are saying</h2></div>
-      <div class="grid">
-        <figure class="story">
-          <p>&ldquo;He&rsquo;s done impressive work in getting the RISE internship program up and running across Carey Baptist and a network of churches south of the river. There&rsquo;s been wonderful fruit through his ministry.&rdquo;</p>
-          <figcaption><b>Dr Damon Sokolowski</b>Training Director, Great Southern Training Hub, Albany</figcaption>
-        </figure>
-        <figure class="story">
-          <p>&ldquo;I grew up in a non-Christian family, but reading the Bible with him one-to-one changed my life forever. It was how I came to faith. I&rsquo;ve since had the privilege of serving alongside him and discipling others myself.&rdquo;</p>
-          <figcaption><b>James Batt</b>Uni student &amp; Senior Leader, Carey Youth, Perth</figcaption>
-        </figure>
-        <figure class="story">
-          <p>&ldquo;Nick is a guy who simply points people to Christ; patiently investing in their spiritual maturity, and raising up others to do the same work for the sake of the gospel.&rdquo;</p>
-          <figcaption><b>Evan McFarlane</b>Rector, St Matthew&rsquo;s Anglican Church, Shenton Park</figcaption>
-        </figure>
+      <div class="center" style="max-width:40em">
+        <p class="eyebrow">Partner with us</p>
+        <h2>Be part of what Jesus is building in WA</h2>
+        <p>Hubs grow when people get behind them. There are two ways you can help.</p>
+      </div>
+      <div class="ways">
+        <div class="way">
+          <p class="tag">Give and champion</p>
+          <h3>Become a champion</h3>
+          <p>Our WA staff raise their own support, and every hub needs trained and supported trainers. Champions give, pray, and help raise the funds that put people and trainers in place.</p>
+          <ul>
+            <li>Support WA staff to grow the work</li>
+            <li>Invest in new trainers for new hubs</li>
+            <li>Gifts of $2 or more are tax-deductible</li>
+          </ul>
+          <div class="btns"><a class="btn primary" href="#start-a-hub">Talk about championing</a></div>
+        </div>
+        <div class="way online">
+          <p class="tag">Teach and mentor</p>
+          <h3>Become a trainer</h3>
+          <p>Help raise up the next generation of pastors and ministry leaders through a vocational pathway, training people in their own church while they keep living, working and serving.</p>
+          <ul>
+            <li>Teach in a hub near you or online</li>
+            <li>Mentor people through their studies</li>
+            <li>VBC helps you get qualified and supported</li>
+          </ul>
+          <div class="btns"><a class="btn ghost" href="#start-a-hub">Ask about training</a></div>
+        </div>
       </div>
     </div>
   </section>
@@ -276,7 +305,7 @@
     <div class="wrap cols">
       <div>
         <p class="eyebrow">Get in touch</p>
-        <h2>Start a hub, or hear the vision</h2>
+        <h2>Start a hub, partner with us, or hear the vision</h2>
         <p>If your church would like to train its people, or you&rsquo;d like to hear more about what VBC is doing in WA, I&rsquo;d love to talk.</p>
         <div class="person">
           <img src="https://www.theordinarypastor.com.au/headshot.jpg" alt="Nicholas Lockwood">
@@ -298,6 +327,8 @@
           <select id="vbcwa-topic">
             <option>talk about starting a hub</option>
             <option>hear more about the vision</option>
+            <option>become a champion</option>
+            <option>become a trainer</option>
             <option>find out about studying</option>
             <option>ask something else</option>
           </select>
