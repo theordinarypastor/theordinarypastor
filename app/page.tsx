@@ -11,9 +11,9 @@ import GiveBanner from '@/components/GiveBanner'
 export const metadata: Metadata = {
   title: { absolute: 'Everyone can. — Nicholas Lockwood, Vocational Bible College WA' },
   description:
-    'Nick Lockwood — Baptist pastor, preacher, and writer based in Perth, WA. Writing on ministry, ordinary faithfulness, and what it means to follow Jesus in the small things.',
+    'Nicholas Lockwood — Baptist pastor, preacher, and writer based in Perth, WA. Writing on ministry, ordinary faithfulness, and what it means to follow Jesus in the small things.',
   openGraph: {
-    title: 'The Ordinary Pastor — Nick Lockwood',
+    title: 'The Ordinary Pastor — Nicholas Lockwood',
     description:
       'Ordinary people. Extraordinary God. Writing on ministry, the Christian life, and faithful preaching from Perth, WA.',
   },
@@ -42,7 +42,7 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-black/30" />
         <div className="relative max-w-4xl mx-auto px-6 py-20 md:py-28">
           <p className="text-white/60 text-xs uppercase tracking-widest mb-6 font-sans">
-            Nick Lockwood &middot; Perth, WA
+            Nicholas Lockwood &middot; Perth, WA
           </p>
           <h2 className="font-serif text-white text-4xl md:text-5xl font-medium leading-tight mb-5 max-w-xl">
             Ordinary people. Extraordinary God.
@@ -85,7 +85,7 @@ export default function HomePage() {
           <span className="w-16 h-16 rounded-full shrink-0 overflow-hidden ring-2 ring-sapphire">
             <Image
               src="/headshot.jpg"
-              alt="Nick Lockwood"
+              alt="Nicholas Lockwood"
               width={64}
               height={64}
               className="object-cover w-full h-full"
@@ -96,7 +96,7 @@ export default function HomePage() {
               About the author
             </p>
             <p className="text-ink/85 leading-[1.85] text-[1.0625rem] mb-4 max-w-xl">
-              I&apos;m Nick — a once Anglican, now Baptist pastor in Perth, shaped by the
+              I&apos;m Nicholas — a once Anglican, now Baptist pastor in Perth, shaped by the
               evangelical tradition and convinced that ordinary, knocked-around jars of clay are
               the kind of people God enjoys, and enjoys working through. I&apos;m all for pastors and
               people who want to be&hellip; ordinary. Walking with the God of the extraordinary.

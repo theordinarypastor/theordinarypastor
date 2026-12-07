@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: '%s — The Ordinary Pastor',
   },
   description:
-    'Nick Lockwood — pastor, preacher, and ordinary follower of Jesus. Writing on ministry, the Christian life, and what it means to be faithful in the small things.',
+    'Nicholas Lockwood — pastor, preacher, and ordinary follower of Jesus. Writing on ministry, the Christian life, and what it means to be faithful in the small things.',
   metadataBase: new URL('https://theordinarypastor.com.au'),
   openGraph: {
     siteName: 'The Ordinary Pastor',

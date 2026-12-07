@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 export const metadata = {
   title: 'Bible Talks | The Ordinary Pastor',
-  description: 'Sermons and Bible talks by Nick Lockwood — expository preaching for ordinary people.',
+  description: 'Sermons and Bible talks by Nicholas Lockwood — expository preaching for ordinary people.',
 }
 
 const talks = [

@@ -1,7 +1,7 @@
 'use client'
 
 import { useMemo, useState } from 'react'
-import { BANK, FINANCE_EMAIL, FIRST_MILESTONE, GIVEN_AND_PLEDGED, fmt, pct } from '@/lib/vbc'
+import { BANK, FINANCE_EMAIL, FIRST_MILESTONE, GIVEN_AND_PLEDGED, VBC_URL, fmt, pct } from '@/lib/vbc'
 
 const FREQUENCIES = ['one-off gift', 'each week', 'each month', 'each year'] as const
 
@@ -221,7 +221,15 @@ ${body}`}
       </div>
 
       <p className="text-xs text-mortar mt-6">
-        Vocational Bible College Ltd is a Deductible Gift Recipient. Gifts of $2 or more are
+        <a
+          href={VBC_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline underline-offset-2 hover:text-ink"
+        >
+          Vocational Bible College Ltd
+        </a>{' '}
+        is a Deductible Gift Recipient. Gifts of $2 or more are
         tax-deductible.
       </p>
     </div>

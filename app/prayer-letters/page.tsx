@@ -6,7 +6,7 @@ import { getAllPrayerLetters } from '@/lib/prayerLetters'
 export const metadata: Metadata = {
   title: 'Prayer Letters',
   description:
-    'Monthly prayer letters from Nick Lockwood — what he\'s thinking about, and what to pray for.',
+    'Monthly prayer letters from Nicholas Lockwood — what he\'s thinking about, and what to pray for.',
 }
 
 export default function PrayerLettersPage() {
