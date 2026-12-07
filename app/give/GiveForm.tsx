@@ -62,7 +62,10 @@ export default function GiveForm() {
     [name, email, address, amount, frequency, anonymous, reference],
   )
 
-  const mailto = `mailto:${FINANCE_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+  const enc = { to: encodeURIComponent(FINANCE_EMAIL), su: encodeURIComponent(subject), body: encodeURIComponent(body) }
+  const mailto = `mailto:${FINANCE_EMAIL}?subject=${enc.su}&body=${enc.body}`
+  const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${enc.to}&su=${enc.su}&body=${enc.body}`
+  const outlook = `https://outlook.live.com/mail/0/deeplink/compose?to=${enc.to}&subject=${enc.su}&body=${enc.body}`
 
   return (
     <div className="max-w-2xl mx-auto px-6 py-14 md:py-20">
@@ -178,13 +181,24 @@ export default function GiveForm() {
           </label>
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-3">
-          <a
-            href={mailto}
-            className="bg-forest-glass text-warmwhite text-sm font-medium px-6 py-3 rounded hover:opacity-90 text-center"
-          >
-            Open the email &rarr;
-          </a>
+        <p className="text-sm text-ink mb-2">Open the email in:</p>
+        <div className="grid grid-cols-3 gap-3 mb-3">
+          {[
+            { label: 'Gmail', href: gmail, external: true },
+            { label: 'Outlook', href: outlook, external: true },
+            { label: 'Mail app', href: mailto, external: false },
+          ].map((o) => (
+            <a
+              key={o.label}
+              href={o.href}
+              {...(o.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+              className="bg-forest-glass text-warmwhite text-sm font-medium px-3 py-3 rounded hover:opacity-90 text-center"
+            >
+              {o.label}
+            </a>
+          ))}
+        </div>
+        <div>
           <button
             type="button"
             onClick={() => {
@@ -192,7 +206,7 @@ export default function GiveForm() {
               setCopied(true)
               setTimeout(() => setCopied(false), 1500)
             }}
-            className="border border-forest-glass text-forest-glass text-sm font-medium px-6 py-3 rounded hover:bg-forest-glass/5"
+            className="w-full border border-forest-glass text-forest-glass text-sm font-medium px-6 py-3 rounded hover:bg-forest-glass/5"
           >
             {copied ? 'Copied' : 'Copy the email text instead'}
           </button>
