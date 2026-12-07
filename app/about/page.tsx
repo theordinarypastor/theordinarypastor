@@ -1,13 +1,14 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import { VBC_URL } from '@/lib/vbc'
 
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Nick Lockwood is a Baptist pastor, preacher, and writer based in Perth, Western Australia — committed to ordinary faithfulness, Christ-centred preaching, and the long work of ministry.',
+    'Nicholas Lockwood is a Baptist pastor, preacher, and writer based in Perth, Western Australia — committed to ordinary faithfulness, Christ-centred preaching, and the long work of ministry.',
   openGraph: {
-    title: 'About Nick Lockwood — The Ordinary Pastor',
+    title: 'About Nicholas Lockwood — The Ordinary Pastor',
     description:
       'Pastor, preacher, and ordinary follower of Jesus. Reformed in theology, shaped by the great tradition, and convinced that faithfulness — not fame — is what God asks of most of us.',
   },
@@ -20,7 +21,7 @@ export default function AboutPage() {
         <div className="shrink-0">
           <Image
             src="/headshot.jpg"
-            alt="Nick Lockwood"
+            alt="Nicholas Lockwood"
             width={120}
             height={120}
             className="rounded-full object-cover"
@@ -34,8 +35,24 @@ export default function AboutPage() {
 
       <div className="space-y-5">
         <p className="text-lg text-mortar leading-relaxed">
-          I&apos;m Nick Lockwood — a Baptist pastor, preacher, and writer based in Perth,
+          I&apos;m Nicholas Lockwood — a Baptist pastor, preacher, and writer based in Perth,
           Western Australia.
+        </p>
+
+        <p className="text-ink/85 leading-[1.85] text-[1.0625rem]">
+          I serve as WA Lead for{' '}
+          <a
+            href={VBC_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sapphire underline underline-offset-2"
+          >
+            Vocational Bible College
+          </a>
+          , training and assessing students from Certificate IV through to Diploma and Advanced
+          Diploma, and helping churches set up local training hubs. I&apos;m committed to people
+          who can&apos;t access theological training and formation through the usual routes, so
+          we bring it to them, in their own churches and communities.
         </p>
 
         <p className="text-ink/85 leading-[1.85] text-[1.0625rem]">

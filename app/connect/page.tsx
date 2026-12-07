@@ -1,11 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import KitSignupForm from '@/components/KitSignupForm'
+import { VBC_URL } from '@/lib/vbc'
 
 export const metadata: Metadata = {
   title: "Let's Connect",
   description:
-    'Get in touch with Nick Lockwood — for preaching invitations, speaking enquiries, or general conversation.',
+    'Get in touch with Nicholas Lockwood — for preaching invitations, speaking enquiries, or general conversation.',
 }
 
 export default function ConnectPage() {
@@ -37,6 +38,34 @@ export default function ConnectPage() {
           >
             nicholas@theordinarypastor.com.au &rarr;
           </a>
+        </div>
+
+        {/* VBC training hubs */}
+        <div className="border border-stone-border rounded-lg p-6 md:p-8 bg-warmwhite">
+          <h2 className="font-serif text-ink text-xl font-medium mb-3">
+            Training in your church
+          </h2>
+          <p className="text-mortar text-sm leading-relaxed mb-5">
+            Want to train your people in the Bible, theology and practical ministry, right where
+            they are? Ask me about starting a Vocational Bible College hub in your church, from
+            Certificate IV through to Advanced Diploma.
+          </p>
+          <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            <a
+              href="mailto:nicholas@theordinarypastor.com.au?subject=VBC%20hub%20enquiry"
+              className="text-sapphire hover:underline underline-offset-2"
+            >
+              Ask me about a hub &rarr;
+            </a>
+            <a
+              href={VBC_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sapphire hover:underline underline-offset-2"
+            >
+              About Vocational Bible College &#8599;
+            </a>
+          </div>
         </div>
 
         {/* Prayer partnership */}

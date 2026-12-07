@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { VBC_URL } from '@/lib/vbc'
 
 export default function Footer() {
   const year = new Date().getFullYear()
@@ -11,7 +12,17 @@ export default function Footer() {
             The Ordinary Pastor
           </p>
           <p className="text-mortar text-xs">
-            Nick Lockwood · Perth, WA · Baptist pastor
+            Nicholas Lockwood · Perth, WA
+            <br />
+            WA Lead,{' '}
+            <a
+              href={VBC_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2 hover:text-ink"
+            >
+              Vocational Bible College
+            </a>
           </p>
         </div>
 
@@ -22,10 +33,9 @@ export default function Footer() {
           <Link href="/prayer-letters" className="hover:text-ink transition-colors">Prayer Letters</Link>
           <Link href="/connect" className="hover:text-ink transition-colors">Let's Connect</Link>
           <Link href="/about" className="hover:text-ink transition-colors">About</Link>
-          <Link href="/#prayer" className="hover:text-ink transition-colors">Partner with me in prayer &rarr;</Link>
-        </nav>
+          <Link href="/#prayer" className="hover:text-ink transition-colors">Partner with me in prayer &rarr;</Link>        </nav>
 
-        <p className="text-mortar text-xs">© {year} Nick Lockwood</p>
+        <p className="text-mortar text-xs">© {year} Nicholas Lockwood</p>
       </div>
     </footer>
   )

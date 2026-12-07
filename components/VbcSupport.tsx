@@ -1,6 +1,6 @@
 import Link from 'next/link'
 
-import { GIVEN_AND_PLEDGED, FIRST_MILESTONE, fmt, pct as getPct } from '@/lib/vbc'
+import { GIVEN_AND_PLEDGED, FIRST_MILESTONE, VBC_URL, fmt, pct as getPct } from '@/lib/vbc'
 
 const tiers = ['$10 a week', '$50 a week', '$5,000 a year', '$10,000 a year']
 
@@ -23,7 +23,15 @@ export function VbcHero() {
     <section className="bg-warmwhite border-b border-stone-border">
       <div className="max-w-4xl mx-auto px-6 py-16 md:py-24">
         <p className="text-forest-glass text-xs uppercase tracking-widest font-sans font-semibold mb-6 pb-3 border-b border-forest-glass/40 max-w-md">
-          Nicholas Lockwood &middot; WA Lead, Vocational Bible College
+          Nicholas Lockwood &middot; WA Lead,{' '}
+          <a
+            href={VBC_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-2 decoration-forest-glass/40 hover:decoration-forest-glass"
+          >
+            Vocational Bible College
+          </a>
         </p>
         <h1 className="font-serif text-forest-glass text-5xl md:text-7xl font-semibold leading-none mb-4">
           Everyone can.
@@ -88,7 +96,15 @@ export function VbcSupport() {
             story fits together?
           </p>
           <p className="text-glasslight/80 leading-[1.8] mb-4">
-            Vocational Bible College is here to help local churches across Perth and regional WA
+            <a
+              href={VBC_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#A6E3CC] underline underline-offset-2"
+            >
+              Vocational Bible College
+            </a>{' '}
+            is here to help local churches across Perth and regional WA
             start training hubs. People study the Bible, theology and practical ministry together,
             with a mentor alongside, while they keep living, working and serving where they are.
           </p>
@@ -96,7 +112,7 @@ export function VbcSupport() {
             Alongside the hubs, VBC Online serves people who can&rsquo;t get to a hub, or for whom a
             full-time, university-style theology degree isn&rsquo;t the right fit.{' '}
             <a
-              href="https://www.vbc.edu.au"
+              href={VBC_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#A6E3CC] underline underline-offset-2"

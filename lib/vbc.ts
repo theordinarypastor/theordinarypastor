@@ -12,3 +12,4 @@ export const FINANCE_EMAIL = 'finances@vbc.edu.au'
 
 export const fmt = (n: number) => `$${n.toLocaleString('en-AU')}`
 export const pct = () => Math.min(100, Math.round((GIVEN_AND_PLEDGED / FIRST_MILESTONE) * 100))
+export const VBC_URL = 'https://www.vbc.edu.au'
