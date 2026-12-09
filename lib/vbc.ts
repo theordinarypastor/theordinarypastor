@@ -1,5 +1,6 @@
 // Update these as gifts and pledges come in.
-export const GIVEN_AND_PLEDGED = 20800
+// Counts toward the $66,000 first-year goal: $8,000 of the $16,000 gift (salary half; the other $8,000 is held cash buffer) + $900/month x 12.
+export const GIVEN_AND_PLEDGED = 18800
 export const FIRST_MILESTONE = 66000
 
 export const BANK = {
