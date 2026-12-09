@@ -1,5 +1,5 @@
 // Update these as gifts and pledges come in.
-export const GIVEN_AND_PLEDGED = 20800
+export const GIVEN_AND_PLEDGED = 26800
 export const FIRST_MILESTONE = 66000
 
 export const BANK = {
