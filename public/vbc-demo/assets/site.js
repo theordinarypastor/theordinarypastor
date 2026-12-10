@@ -21,7 +21,7 @@
   // Demo bar + header
   var header = el(
     '<div>' +
-    '<div class="demobar"><b>Demo only.</b> A concept rebuild of vbc.edu.au, not the official site. <a href="' + BASE + 'editing.html">How staff would edit it</a></div>' +
+    '<div class="demobar"><b>Demo only</b>, not the official VBC site. <span class="vswitch"><a href="' + BASE + 'classic.html"' + (here === 'classic.html' ? ' class="on"' : '') + '>A: Straight rebuild</a><a href="' + BASE + 'index.html"' + (here === 'index.html' ? ' class="on"' : '') + '>B: Reimagined</a></span> <a href="' + BASE + 'editing.html">How it was made</a></div>' +
     '<header class="hdr"><div class="wrap">' +
     '<a class="logo" href="' + BASE + 'index.html"><img src="' + LOGO + '" alt=""><span>Vocational Bible College<small>Everyday ministry training</small></span></a>' +
     '<nav class="nav" aria-label="Main">' + NAV.map(function (n) {
@@ -129,6 +129,26 @@
       });
     });
   }
+
+  // "Which one sounds like you?"
+  var cards = document.querySelectorAll('.you-card');
+  cards.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var k = c.getAttribute('data-you');
+      cards.forEach(function (o) { o.setAttribute('aria-selected', o === c); });
+      document.querySelectorAll('.you-answer').forEach(function (a) { a.hidden = a.getAttribute('data-for') !== k; });
+      var a = document.querySelector('.you-answer[data-for="' + k + '"]');
+      var grid = c.parentNode;
+      if (innerWidth <= 560) { c.insertAdjacentElement('afterend', a); a.style.flexBasis = '100%'; a.style.marginTop = '0'; }
+      else { grid.insertAdjacentElement('afterend', a); a.style.flexBasis = ''; a.style.marginTop = ''; }
+      setTimeout(function () { var r = a.getBoundingClientRect(); if (r.top > innerHeight * 0.7 || r.top < 0) (innerWidth <= 560 ? c : a).scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30);
+    });
+  });
+
+  // Enquiry page: carry over the choice from the homepage
+  var topic = new URLSearchParams(location.search).get('topic');
+  var msgs = { hands: "I'm not really a study person, but I'd love to know more.", years: "It's been a long time since I studied. Could I do this?", busy: "My life is full, but I'd love to grow. What could part-time look like?", called: "I think God might be calling me and I'd like to talk it through.", ordained: "I work in a trade but I'd like to head towards being a pastor. What would the path look like?", esl: "English is my second language. I'd love to know if I could study with VBC.", pastor: "I'm a pastor and I'd like to talk about training our leaders through a hub." };
+  if (topic && msgs[topic]) { var m = document.getElementById('m'); if (m && !m.value) m.value = msgs[topic]; var t = document.getElementById('t'); if (t) t.value = topic === 'pastor' ? 'starting a training hub' : 'a no-pressure chat'; }
 
   // Mail-composer forms: <form data-mailto="addr">
   document.querySelectorAll('form[data-mailto]').forEach(function (f) {
