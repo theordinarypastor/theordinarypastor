@@ -1,0 +1,45 @@
+{
+  "nextHub": "We're looking for churches in the gaps: the far north, Rockingham, the Wheatbelt and the South West.",
+  "hubs": [
+    {
+      "name": "Carey Baptist Church",
+      "region": "Perth South",
+      "blurb": "Harrisdale. Home of RISE, now a VBC hub.",
+      "status": "Running",
+      "courses": ["Certificate IV"],
+      "contact": { "name": "Nicholas Lockwood", "role": "WA Lead, Vocational Bible College", "email": "nicholaslockwood@vbc.edu.au", "phone": "0457 558 711" }
+    },
+    {
+      "name": "Woodvale Baptist Church",
+      "region": "Perth North",
+      "blurb": "Woodvale, serving the northern suburbs.",
+      "status": "Running",
+      "courses": ["Certificate IV"],
+      "contact": { "name": "Nicholas Lockwood", "role": "WA Lead, Vocational Bible College", "email": "nicholaslockwood@vbc.edu.au", "phone": "0457 558 711" }
+    },
+    {
+      "name": "Great Southern Training Hub",
+      "region": "Great Southern",
+      "blurb": "Hosted by Albany Baptist Church.",
+      "status": "Running",
+      "courses": ["Certificate IV"],
+      "contact": { "name": "Damon Sokolowski", "role": "Great Southern Training Hub", "email": "damonsokolowski@vbc.edu.au", "phone": "" }
+    },
+    {
+      "name": "Albany Ministry Training",
+      "region": "Great Southern",
+      "blurb": "Living Water Anglican Church, Albany.",
+      "status": "Running",
+      "courses": ["Diploma"],
+      "contact": { "name": "Nicholas Lockwood", "role": "WA Lead, Vocational Bible College", "email": "nicholaslockwood@vbc.edu.au", "phone": "0457 558 711" }
+    },
+    {
+      "name": "Hills hub",
+      "region": "Perth Hills",
+      "blurb": "A partnership of churches in Midland and Parkerville, planned for 2027.",
+      "status": "Starting 2027",
+      "courses": ["Certificate IV"],
+      "contact": { "name": "Rod Entwistle", "role": "Parkerville Baptist Church", "email": "rod.entwistle@parkerville.net.au", "phone": "" }
+    }
+  ]
+}
