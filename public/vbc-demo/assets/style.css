@@ -24,7 +24,10 @@ section{padding:clamp(64px,9vw,120px) 0}
 .navy{background:var(--navy);color:#cfd8e2}.navy h2,.navy h3{color:#fff}
 
 /* Demo bar */
-.demobar{background:#111;color:#ddd;font-size:13px;text-align:center;padding:8px 16px;letter-spacing:.02em}
+.demobar{background:#111;color:#cfcfcf;font-size:15px;line-height:1.45;padding:14px max(5vw,20px);display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+.demobar-in{display:flex;flex-direction:column;gap:2px;max-width:760px}
+.demobar-in b{font-size:16px}
+.demobar-nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .demobar b{color:#fff}.demobar a{color:#fff}
 
 /* Header */
@@ -231,4 +234,4 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
 .vswitch{display:inline-flex;background:#2a2a2a;border-radius:999px;padding:3px;margin:0 8px;vertical-align:middle}
 .vswitch a{color:#bbb!important;text-decoration:none;padding:3px 12px;border-radius:999px;font-weight:600}
 .vswitch a.on{background:#fff;color:#111!important}
-@media (max-width:560px){.demobar{font-size:12px;line-height:2}}
+@media (max-width:560px){.demobar{font-size:14px}.demobar-in b{font-size:15px}.vswitch{margin:0}}

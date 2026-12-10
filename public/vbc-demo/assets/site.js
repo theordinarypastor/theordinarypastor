@@ -21,7 +21,7 @@
   // Demo bar + header
   var header = el(
     '<div>' +
-    '<div class="demobar"><b>Demo only</b>, not the official VBC site. <span class="vswitch"><a href="' + BASE + 'classic.html"' + (here === 'classic.html' ? ' class="on"' : '') + '>A: Straight rebuild</a><a href="' + BASE + 'index.html"' + (here === 'index.html' ? ' class="on"' : '') + '>B: Reimagined</a></span> <a href="' + BASE + 'editing.html">How it was made</a></div>' +
+    '<div class="demobar"><div class="demobar-in"><b>This is a concept demo, not the official VBC website.</b><span>Built by Nicholas Lockwood with Claude to show what vbc.edu.au could become. Please don&rsquo;t share the link.</span></div><div class="demobar-nav"><span class="vswitch"><a href="' + BASE + 'classic.html"' + (here === 'classic.html' ? ' class="on"' : '') + '>A: Straight rebuild</a><a href="' + BASE + 'index.html"' + (here === 'index.html' ? ' class="on"' : '') + '>B: Reimagined</a></span> <a href="' + BASE + 'editing.html">How it was made</a></div></div>' +
     '<header class="hdr"><div class="wrap">' +
     '<a class="logo" href="' + BASE + 'index.html"><img src="' + LOGO + '" alt=""><span>Vocational Bible College<small>Everyday ministry training</small></span></a>' +
     '<nav class="nav" aria-label="Main">' + NAV.map(function (n) {
