@@ -1,0 +1,20 @@
+[
+  { "name": "Daniel", "title": "From quiet servant to youth pastor", "role": "Youth pastor · Perth hub", "tags": ["wa"],
+    "summary": "Daniel never told anyone he felt called. He just served in youth group, week after week. In his church's hub he found gifts he didn't know he had, went on to two more years of training, and now he's a youth pastor." },
+  { "name": "Sam", "title": "From morning tea to caring for a team", "role": "Education assistant · Perth hub", "tags": ["wa"],
+    "summary": "Sam left school after Year 10 and came to Jesus out of witchcraft, knowing nothing of the Bible. In her hub she grew in faith and in confidence caring for people, then trained at TAFE and now works in schools." },
+  { "name": "Amy", "title": "A gap year that grew into a calling", "role": "Student · Carey Baptist, Harrisdale", "tags": ["wa", "featured"],
+    "summary": "At 19, Amy serves in her church's youth program and studies the Certificate IV through Carey's hub, alongside her parents. \"It's a day a week, but you get to learn heaps.\"", "link": "https://www.vbc.edu.au/stories/leah-philp" },
+  { "name": "Tomas Cera", "title": "Concrete by day, youth ministry by night", "role": "Youth leader · Father of four", "tags": ["featured"],
+    "summary": "Tomas keeps studying while working as a concrete labourer and running a youth ministry, because the training bends to fit his life.", "link": "https://www.vbc.edu.au/stories/tomas-cera-update" },
+  { "name": "Dave Sutherland", "title": "A chance to study theology, at last", "role": "Teacher · Former missionary", "tags": ["featured"],
+    "summary": "After years in classrooms and on the mission field, Dave finally found a way to study theology that suits his life.", "link": "https://www.vbc.edu.au/stories/2026/10/21/a-chance-to-study-theology-at-last-dave-sutherlands-storynbsp" },
+  { "name": "Roger Day", "title": "No retirement from Jesus", "role": "Print-shop owner · Student", "tags": [],
+    "summary": "Past retirement age, Roger still runs his print shop, serves at church, and has started studying with VBC.", "link": "https://www.vbc.edu.au/stories/2026/6/26/roger-day" },
+  { "name": "Mitchell Eades", "title": "From the ICU to ministry", "role": "Trainee", "tags": [],
+    "summary": "Mitchell sees his recovery from a coma as a second chance from God, and he's now training for ministry.", "link": "https://www.vbc.edu.au/stories/mitchell-eades" },
+  { "name": "Ryan", "title": "From the tools to theology", "role": "Diesel mechanic · Pastor", "tags": [],
+    "summary": "A diesel mechanic from Devonport met Jesus after a camping trip. Now he's in pastoral ministry and starting the Advanced Diploma.", "link": "https://www.vbc.edu.au/stories/2026/02/from-the-tools-to-theology" },
+  { "name": "Joshua Downs", "title": "Faith that saves", "role": "Certificate IV student", "tags": [],
+    "summary": "Joshua drifted from faith as a teenager. Through hard years he found the gospel again, and now studies while raising four kids.", "link": "https://www.vbc.edu.au/stories/2026/04/faith-that-saves" }
+]

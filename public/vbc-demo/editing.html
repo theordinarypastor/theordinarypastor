@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>How editing works | Vocational Bible College (demo)</title>
+<meta name="description" content="How VBC staff would update this site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/vbc-demo/assets/style.css">
+</head>
+<body>
+<main>
+<section class="page-hero"><div class="wrap"><span class="eyebrow">Behind the scenes</span><h1>&ldquo;So who edits it?&rdquo;</h1><p class="lede">The fair question about leaving Squarespace. Here&rsquo;s how this demo is built so non-technical staff can keep it up to date.</p></div></section>
+<section><div class="wrap grid g3">
+<div class="card reveal"><div class="icon">&#9998;</div><h3>Content lives in simple files</h3><p>Hubs, contacts and stories aren&rsquo;t buried in page layouts. Each is a short, plain list. Change a line and every page that shows it updates.</p></div>
+<div class="card reveal"><div class="icon blue">&#128172;</div><h3>Or just ask</h3><p>&ldquo;Add a hub in Bunbury, contact Jane Smith&rdquo; is a one-sentence request to an AI assistant, which makes the change and shows you before it goes live.</p></div>
+<div class="card reveal"><div class="icon">&#128274;</div><h3>Every change is saved</h3><p>Each edit is recorded with who made it and when, and any change can be rolled back in a click.</p></div>
+</div></section>
+<section class="soft"><div class="wrap split">
+<div class="reveal"><span class="eyebrow">Example</span><h2>Adding a WA hub</h2><p class="lede">This is the whole entry for the Great Southern hub. Copy it, change the words, save. The hub card, filter and contact button all appear on the WA page.</p>
+<p><a class="arrow" href="/vbc-demo/content/hubs.json">See the real hubs file</a></p></div>
+<pre class="reveal"><code>{
+  <span class="k">"name"</span>: <span class="s">"Great Southern Training Hub"</span>,
+  <span class="k">"region"</span>: <span class="s">"Great Southern"</span>,
+  <span class="k">"blurb"</span>: <span class="s">"Hosted by Albany Baptist Church."</span>,
+  <span class="k">"status"</span>: <span class="s">"Running"</span>,
+  <span class="k">"courses"</span>: [<span class="s">"Certificate IV"</span>],
+  <span class="k">"contact"</span>: {
+    <span class="k">"name"</span>: <span class="s">"Damon Sokolowski"</span>,
+    <span class="k">"email"</span>: <span class="s">"damonsokolowski@vbc.edu.au"</span>
+  }
+}</code></pre>
+</div></section>
+<section><div class="wrap" style="max-width:820px">
+<div class="reveal"><span class="eyebrow">Honest trade-offs</span><h2>Things to weigh</h2></div>
+<details class="reveal" open><summary>What Squarespace does well</summary><p>Drag-and-drop editing anyone can learn, built-in forms, newsletters and hosting in one bill. A custom site needs a clear plan for who makes changes.</p></details>
+<details class="reveal"><summary>What a custom site does better</summary><p>Faster pages, a design that isn&rsquo;t boxed in by templates, content you own in plain files, and pages built around what VBC actually needs (hubs, courses, stories) rather than generic blocks.</p></details>
+<details class="reveal"><summary>What a move would involve</summary><p>Hosting (often free or low-cost for charities), moving the domain, a form and newsletter service, redirects from old addresses, and a short handover so staff are confident editing.</p></details>
+<details class="reveal"><summary>An easy middle path</summary><p>A visual editor (such as Decap or TinaCMS) can sit on top of these files, giving staff a Squarespace-like form to fill in while keeping the speed and flexibility.</p></details>
+</div></section>
+</main>
+<script src="/vbc-demo/assets/site.js"></script>
+</body>
+</html>
