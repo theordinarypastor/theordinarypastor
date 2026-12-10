@@ -3,7 +3,15 @@
 (function () {
   var BASE = '/vbc-demo/';
   var LOGO = 'https://images.squarespace-cdn.com/content/v1/57ad1412414fb5e8bfce7b43/1472178875019-74L8YF8X9X7WHUM4VIAH/VBC+Logo.jpg?format=300w';
-  var NAV = [
+  var VIC = location.pathname.indexOf(BASE + 'victoria/') === 0;
+  var NAV = VIC ? [
+    ['victoria/index.html', 'Home'],
+    ['victoria/two-ways.html', 'Two ways to train'],
+    ['victoria/mission-partners.html', 'Mission partners'],
+    ['victoria/stephen.html', 'Meet Stephen'],
+    ['courses.html', 'Courses'],
+    ['stories.html', 'Stories']
+  ] : [
     ['index.html', 'Home'],
     ['courses.html', 'Courses'],
     ['how-it-works.html', 'How it works'],
@@ -13,7 +21,9 @@
     ['about.html', 'About'],
     ['support.html', 'Support']
   ];
-  var here = location.pathname.split('/').pop() || 'index.html';
+  var HOME = VIC ? 'victoria/index.html' : 'index.html';
+  var ENQ = VIC ? 'victoria/enquire.html' : 'apply.html';
+  var here = location.pathname.slice(BASE.length) || 'index.html'; if (/\/$/.test(here)) here += 'index.html';
 
   function el(html) { var d = document.createElement('div'); d.innerHTML = html.trim(); return d.firstChild; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -21,13 +31,15 @@
   // Demo bar + header
   var header = el(
     '<div>' +
-    '<div class="demobar"><div class="demobar-in"><b>This is a concept demo, not the official VBC website.</b><span>Built by Nicholas Lockwood with Claude to show what vbc.edu.au could become. Please don&rsquo;t share the link.</span></div><div class="demobar-nav"><span class="vswitch"><a href="' + BASE + 'classic.html"' + (here === 'classic.html' ? ' class="on"' : '') + '>A: Straight rebuild</a><a href="' + BASE + 'index.html"' + (here === 'index.html' ? ' class="on"' : '') + '>B: Reimagined</a></span> <a href="' + BASE + 'editing.html">How it was made</a></div></div>' +
+    '<div class="demobar"><div class="demobar-in"><b>This is a concept demo, not the official VBC website.</b><span>Built by Nicholas Lockwood with Claude to show what vbc.edu.au could become. Please don&rsquo;t share the link.</span></div><div class="demobar-nav"><span class="vswitch">' + (VIC
+      ? '<a href="' + BASE + 'index.html">National</a><a href="' + BASE + 'victoria/index.html" class="on">Victoria</a>'
+      : '<a href="' + BASE + 'classic.html"' + (here === 'classic.html' ? ' class="on"' : '') + '>A: Straight rebuild</a><a href="' + BASE + 'index.html"' + (here === 'index.html' ? ' class="on"' : '') + '>B: Reimagined</a><a href="' + BASE + 'victoria/index.html">Victoria</a>') + '</span> <a href="' + BASE + 'editing.html">How it was made</a></div></div>' +
     '<header class="hdr"><div class="wrap">' +
-    '<a class="logo" href="' + BASE + 'index.html"><img src="' + LOGO + '" alt=""><span>Vocational Bible College<small>Everyday ministry training</small></span></a>' +
+    '<a class="logo" href="' + BASE + HOME + '"><img src="' + LOGO + '" alt=""><span>Vocational Bible College<small>' + (VIC ? 'Victoria' : 'Everyday ministry training') + '</small></span></a>' +
     '<nav class="nav" aria-label="Main">' + NAV.map(function (n) {
       return '<a href="' + BASE + n[0] + '"' + (here === n[0] ? ' class="active" aria-current="page"' : '') + '>' + n[1] + '</a>';
     }).join('') + '</nav>' +
-    '<a class="btn primary small cta" href="' + BASE + 'apply.html">Enquire</a>' +
+    '<a class="btn primary small cta" href="' + BASE + ENQ + '">Enquire</a>' +
     '<button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>' +
     '</div></header></div>'
   );
@@ -46,7 +58,7 @@
     '<div><a class="logo" href="' + BASE + 'index.html" style="color:#fff"><img src="' + LOGO + '" alt="" style="border-radius:10px;background:#fff"><span>Vocational Bible College</span></a>' +
     '<p style="margin-top:18px;max-width:22em">Practical Bible training for everyday Christians, in the local church, with a mentor alongside.</p></div>' +
     '<div><h4>Study</h4><a href="' + BASE + 'courses.html">Courses</a><a href="' + BASE + 'how-it-works.html">Apprenticeships</a><a href="' + BASE + 'online.html">Online campus</a><a href="' + BASE + 'apply.html">How to apply</a></div>' +
-    '<div><h4>VBC</h4><a href="' + BASE + 'about.html">About</a><a href="' + BASE + 'western-australia.html">Western Australia</a><a href="' + BASE + 'stories.html">Stories</a><a href="' + BASE + 'support.html">Support VBC</a></div>' +
+    '<div><h4>VBC</h4><a href="' + BASE + 'about.html">About</a><a href="' + BASE + 'western-australia.html">Western Australia</a><a href="' + BASE + 'victoria/index.html">Victoria</a><a href="' + BASE + 'stories.html">Stories</a><a href="' + BASE + 'support.html">Support VBC</a></div>' +
     '<div><h4>Stay in touch</h4><p>Stories and prayer points, a few times a year.</p>' +
     '<form onsubmit="event.preventDefault();this.innerHTML=\'<p style=&quot;color:#fff&quot;>Thanks! (Demo: nothing was sent.)</p>\'"><input type="email" required placeholder="Your email" aria-label="Email"><button class="btn primary small">Join</button></form></div>' +
     '</div><div class="base"><span>&copy; 2026 Vocational Bible College Ltd &middot; ABN 95 609 027 410 &middot; RTO 41496</span><span>Concept demo, December 2026</span></div></div></footer>'
@@ -147,8 +159,9 @@
 
   // Enquiry page: carry over the choice from the homepage
   var topic = new URLSearchParams(location.search).get('topic');
-  var msgs = { hands: "I'm not really a study person, but I'd love to know more.", years: "It's been a long time since I studied. Could I do this?", busy: "My life is full, but I'd love to grow. What could part-time look like?", called: "I think God might be calling me and I'd like to talk it through.", ordained: "I work in a trade but I'd like to head towards being a pastor. What would the path look like?", esl: "English is my second language. I'd love to know if I could study with VBC.", pastor: "I'm a pastor and I'd like to talk about training our leaders through a hub." };
-  if (topic && msgs[topic]) { var m = document.getElementById('m'); if (m && !m.value) m.value = msgs[topic]; var t = document.getElementById('t'); if (t) t.value = topic === 'pastor' ? 'starting a training hub' : 'a no-pressure chat'; }
+  var msgs = { hands: "I'm not really a study person, but I'd love to know more.", years: "It's been a long time since I studied. Could I do this?", busy: "My life is full, but I'd love to grow. What could part-time look like?", called: "I think God might be calling me and I'd like to talk it through.", ordained: "I work in a trade but I'd like to head towards being a pastor. What would the path look like?", esl: "English is my second language. I'd love to know if I could study with VBC.", pastor: "I'm a pastor and I'd like to talk about training our leaders through a hub.", livein: "I'm interested in the Global Disciples Melbourne live-in program.", mission: "We're a mission sending organisation and we'd like to talk about training our people.", trainer: "I'd like to talk about becoming a VBC trainer in Victoria." };
+  var tsel = { pastor: 'hosting training at my church', livein: 'Global Disciples Melbourne (live-in)', mission: 'a mission partnership', trainer: 'becoming a trainer' };
+  if (topic && msgs[topic]) { var m = document.getElementById('m'); if (m && !m.value) m.value = msgs[topic]; var t = document.getElementById('t'); if (t) { var want = VIC ? (tsel[topic] || 'a no-pressure chat') : (topic === 'pastor' ? 'starting a training hub' : 'a no-pressure chat'); if ([].some.call(t.options, function (o) { return o.text === want; })) t.value = want; } }
 
   // Mail-composer forms: <form data-mailto="addr">
   document.querySelectorAll('form[data-mailto]').forEach(function (f) {
