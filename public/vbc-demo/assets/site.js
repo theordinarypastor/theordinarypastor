@@ -116,12 +116,12 @@
       hubBox.addEventListener('click', function (e) {
         var b = e.target.closest('[data-i]'); if (!b) return;
         var h = hubs[+b.getAttribute('data-i')], c = h.contact;
-        var initials = c.name.split(" office")[0].split(' ').map(function (w) { return w[0]; }).join('').slice(0, 2);
+        var initials = c.short || c.name.split(' ').map(function (w) { return w[0]; }).join('').slice(0, 2);
         var subject = encodeURIComponent('VBC hub enquiry: ' + h.name);
         panel.innerHTML = '<button class="x" aria-label="Close">&times;</button>' +
           '<span class="eyebrow">' + esc(h.name) + '</span><h3 id="sheet-h" style="font-size:26px">Talk to the hub</h3>' +
           '<div class="person"><div class="avatar">' + esc(initials) + '</div><div><b style="color:var(--ink);font-size:19px">' + esc(c.name) + '</b><br><span class="note" style="font-size:15px">' + esc(c.role) + '</span></div></div>' +
-          '<div class="row"><a class="btn primary" href="mailto:' + esc(c.email) + '?subject=' + subject + '">Email ' + esc(c.name.split(' ')[0]) + '</a>' +
+          '<div class="row"><a class="btn primary" href="mailto:' + esc(c.email) + '?subject=' + subject + '">Email ' + esc(c.short || c.name.split(' ')[0]) + '</a>' +
           (c.phone ? '<a class="btn ghost" href="tel:' + esc(c.phone.replace(/\s/g, '')) + '">Call ' + esc(c.phone) + '</a>' : '') + '</div>' +
           '<p class="note" style="margin-top:16px">' + esc(c.email) + '</p>';
         sheet.classList.add('open');

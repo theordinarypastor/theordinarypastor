@@ -55,8 +55,9 @@
         "Diploma"
       ],
       "contact": {
-        "name": "Living Water office",
-        "role": "Albany Ministry Training, Living Water Anglican Church",
+        "name": "Albany Ministry Training",
+        "short": "AMT",
+        "role": "Living Water Anglican Church office",
         "email": "admin@lwac.org.au",
         "phone": "08 9844 8850"
       }
